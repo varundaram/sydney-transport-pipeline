@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+configs/*.env
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Data dumps
+*.csv
+*.json
+*.zip
+*.avro
+*.parquet
+
+# IDE configs
+.vscode/
+.idea/
